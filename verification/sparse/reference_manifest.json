@@ -1,0 +1,42 @@
+{
+  "capture": "corpact_sparse",
+  "input_manifest_sha256": "6544e799c9755135bbb69a6dbdb87ca4931aacffda9113912b5460e3668b95f6",
+  "files": {
+    "changes.csv": {
+      "original_path": "2026-11-24_20261129T070957_4820b85c/changes.csv",
+      "sha256": "c871ae4e2bb06b9c2f1d57b1cab448ac63d6d97c8b51971f9dedc743bd251c73",
+      "kind": "unchanged"
+    },
+    "sparse.csv": {
+      "original_path": "2026-11-24_20261129T070957_4820b85c/sparse.csv",
+      "sha256": "1c964652c9c7b69024af1138acfac848548ed7bb72090f8263070dcf2a27df9f",
+      "kind": "unchanged"
+    },
+    "timings.csv": {
+      "original_path": "2026-11-24_20261129T070957_4820b85c/timings.csv",
+      "sha256": "04006966de89546fda1824fbc5a0ba0161eb75d213d7eb386e2aadb6268ee0c5",
+      "kind": "unchanged"
+    },
+    "snapshot.json.gz": {
+      "original_path": "2026-11-24_20261129T070957_4820b85c/snapshot.json.gz",
+      "sha256": "f68a3141fc24163b68f71024a3aa473b6af7ae76a6d9fd6b313cbb062c39b05c",
+      "kind": "unchanged"
+    },
+    "indicator_cache.npz": {
+      "original_path": "2026-11-24_20261129T070957_4820b85c/indicator_cache.npz",
+      "sha256": "aab69037b66bf58a5074ed7a1699cbac4b69da7d0fc9995fe7a81d5fcbb0b152",
+      "kind": "unchanged"
+    },
+    "indicator_cache.npz.sha256": {
+      "original_path": "2026-11-24_20261129T070957_4820b85c/indicator_cache.npz.sha256",
+      "sha256": "0e4ca6957669d077c57b4acef5035b4e1cc6acc0196518f29813dd53e649bf68",
+      "kind": "unchanged"
+    },
+    "summary.json": {
+      "original_path": "2026-11-24_20261129T070957_4820b85c/summary.json",
+      "sha256": "12f1eb53e4423ffe79eafbe284173f5c64d2b2f48a9f0e435d10c3543d22c69f",
+      "kind": "selected_fields"
+    }
+  },
+  "original_output_hashes_verified": 7
+}

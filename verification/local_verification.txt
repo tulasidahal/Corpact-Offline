@@ -1,0 +1,42 @@
+Local validation environment: Linux-6.18.57-x86_64-with-glibc2.41, Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0. Django was unavailable, so local replay used a minimal settings/management-command harness substitute outside the release. Original computation engines and captured source playback were executed. Native Windows and real pinned Django environment validation remain pending. No local elapsed times represent production database timing.
+
+=== sparse ===
+{
+  "status": "all_source_calls_replayed",
+  "input_manifest_sha256": "6544e799c9755135bbb69a6dbdb87ca4931aacffda9113912b5460e3668b95f6",
+  "source_calls": 4,
+  "timing_note": "File replay only; recorded source timings are observations from the capture, not offline SQL execution. New kernel timings are machine-specific."
+}
+
+MATCH changes.csv
+MATCH sparse.csv selected fields
+MATCH summary.json (benchmark, sparse cases, source counts)
+MATCH snapshot panels
+MATCH cache array keys
+MATCH cache structural metadata
+CACHE COMPARISON {"cells": 2591146, "differing_cells": 0, "maximum_absolute_difference": 0.0, "nonfinite_mismatches": 0}
+MATCH indicator cache arrays (NaNs equal, version strings excluded)
+PASS: selected captured server results reproduced; production timing and historical paper parity are not tested.
+
+=== e2e ===
+{
+  "status": "all_source_calls_replayed",
+  "input_manifest_sha256": "746293ea4dc32b5e3645cdbdce968aef0da0cb3b9a35a44eef82723dfbc14de9",
+  "source_calls": 106,
+  "timing_note": "File replay only; recorded source timings are observations from the capture, not offline SQL execution. New kernel timings are machine-specific."
+}
+
+MATCH metadata.json (workload design, dirty symbols and source counts)
+MATCH samples.csv selected fields
+MATCH samples.json selected fields
+MATCH checksum_probes.csv selected fields
+MATCH checksum_probes.json selected fields
+MATCH summary.csv selected fields
+MATCH summary.json selected fields
+MATCH paper_summary.csv selected fields
+MATCH seed_summary.csv selected fields
+MATCH ASSUMPTIONS.txt
+NOTE: recorded SQL checksum results are replayed and validated against Python fingerprints; live SQL performance is not re-executed.
+PASS: selected captured server results reproduced; production timing and historical paper parity are not tested.
+
+Full replay completed all six workloads of five paired repetitions, with exact within-pair validation and 106 recorded calls.

@@ -1,0 +1,57 @@
+{
+  "capture": "corpact_e2e",
+  "input_manifest_sha256": "746293ea4dc32b5e3645cdbdce968aef0da0cb3b9a35a44eef82723dfbc14de9",
+  "files": {
+    "samples.csv": {
+      "original_path": "2026-11-26_20261129T071029_b9940920/samples.csv",
+      "sha256": "b58401536df2d90f50152c0f4dae174a08e134139bfe992f796353387f4de8d0",
+      "kind": "unchanged"
+    },
+    "samples.json": {
+      "original_path": "2026-11-26_20261129T071029_b9940920/samples.json",
+      "sha256": "14c2bbf0e9a27e29ae726c6ba2821cb5caef2e362f35c3c6d00294134d1b7aa2",
+      "kind": "unchanged"
+    },
+    "checksum_probes.csv": {
+      "original_path": "2026-11-26_20261129T071029_b9940920/checksum_probes.csv",
+      "sha256": "4cea3563a17eab0846ebf1af1530ec327863dd4961e0a969d0c8e33425ac8089",
+      "kind": "unchanged"
+    },
+    "checksum_probes.json": {
+      "original_path": "2026-11-26_20261129T071029_b9940920/checksum_probes.json",
+      "sha256": "0c032d1f49bb0dfd6de2f2ce946811307488bd0bbd1098eeb4e81932eeb8ba83",
+      "kind": "unchanged"
+    },
+    "summary.csv": {
+      "original_path": "2026-11-26_20261129T071029_b9940920/summary.csv",
+      "sha256": "d10f921bfd2abeca2e5800afb00a0176e79fc90e321f8564e8aad36c0fca12bf",
+      "kind": "unchanged"
+    },
+    "summary.json": {
+      "original_path": "2026-11-26_20261129T071029_b9940920/summary.json",
+      "sha256": "1c442ed0455e44330e4e3ae0b78f2b8a3aed0c67e07f14ff44533799d72b36e1",
+      "kind": "unchanged"
+    },
+    "paper_summary.csv": {
+      "original_path": "2026-11-26_20261129T071029_b9940920/paper_summary.csv",
+      "sha256": "51adf0c2483b60ac04c577d7186652cee5f608218daf6601d301547f94ae2eba",
+      "kind": "unchanged"
+    },
+    "seed_summary.csv": {
+      "original_path": "2026-11-26_20261129T071029_b9940920/seed_summary.csv",
+      "sha256": "7cba1ad9cf6cd31ba3a04a374a12b80fd97e5ffef1876b1b7b1e0055e6c22674",
+      "kind": "unchanged"
+    },
+    "ASSUMPTIONS.txt": {
+      "original_path": "2026-11-26_20261129T071029_b9940920/ASSUMPTIONS.txt",
+      "sha256": "c4e72748c530506b4051afc35fa3af44444586022b60c9fb2c80b63bc2f813a8",
+      "kind": "unchanged"
+    },
+    "metadata.json": {
+      "original_path": "2026-11-26_20261129T071029_b9940920/metadata.json",
+      "sha256": "d5c88822b280add287d8efa9d08790c6d6644bc501beb950fc6d9e4ffd4cd523",
+      "kind": "selected_fields"
+    }
+  },
+  "original_output_hashes_verified": 11
+}
