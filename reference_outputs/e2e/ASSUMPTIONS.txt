@@ -1,0 +1,32 @@
+READ-ONLY E2E EXPERIMENT
+Both timed paths use the adjusted table; raw is preparation only. Selected old
+closes are raw values on common dates, with the complete adjusted key grid.
+No source mutation, authenticated event arrival, or actual prior adjusted
+version is inferred by this simulation. Append reads whole dirty histories;
+counts alone do not prove the old prefix is unchanged. A prior observed snapshot
+or explicitly simulated earlier cutoff is checked exactly. Separate read-only
+repeatable-read transactions per timed path; FULL must exactly match setup.
+Every selective result is checked against FULL, including date/close arrays,
+NaNs and terminal RSI state. A failed check aborts without publishing results.
+Both paths serialize the full local snapshot and NPZ cache; only SELECTIVE
+also writes the checksum map. FULL retains the original artifact contract.
+Selective cache load is timed; no resident cache or partitioned persistence is
+assumed. Setup of the previous files and independent validation are excluded.
+Buffered writes by default; --fsync includes local file and directory sync.
+The checksum SELECT scans the scoped table and returns one row per symbol.
+checksum_input_rows counts scoped physical input rows, NOT MySQL rows_examined
+or bytes physically read; returned detail rows are separately recorded. SQL
+cap is a fail-closed logical bound, not a server scan or CPU bound. Use DBA
+approved SELECT-only credentials; MAX_EXECUTION_TIME is a MySQL optimizer hint,
+not an absolute wall-clock/resource guarantee. No flush or cache manipulation.
+First-access probes are cold-ish only in the sense of first process access;
+server and OS cache state is unknown. Timed paths follow setup and likely warm.
+Fingerprint collisions remain possible, particularly CRC32 sums. Optional
+SHA256 two-limb sum is stronger but not collision-free. SQL decimal grammar
+is deliberately restricted; unsupported values and SQL/Python parity failures
+abort. FLOAT-to-string differences across server/driver are not assumed away.
+A validated experiment does not prove a production checksum will never miss a
+change. Production would require a complete version/event journal or periodic
+exact reconciliation. No impact on production traffic is measured; run in
+staging or a low-load window after upstream jobs finish. Local artifacts may
+contain proprietary data: share only aggregate reports and scrub metadata.

@@ -1,0 +1,11 @@
+table,repetition,cache_condition,checksum_input_rows,checksum_result_rows,checksum_query_ms,checksum_decode_ms,checksum_queries
+raw,1,first_access_unverified_coldish,435371,284,15177.979352,0.821013,1
+adjusted,1,first_access_unverified_coldish,432603,284,13785.504834,0.802942,1
+adjusted,2,repeated_likely_warm,432603,284,14479.080861,0.721601,1
+raw,2,repeated_likely_warm,435371,284,12262.284976,0.730771,1
+raw,3,repeated_likely_warm,435371,284,13035.809586,0.618929,1
+adjusted,3,repeated_likely_warm,432603,284,13681.94504,0.582728,1
+adjusted,4,repeated_likely_warm,432603,284,15218.298641,0.645419,1
+raw,4,repeated_likely_warm,435371,284,13892.956026,0.74387,1
+raw,5,repeated_likely_warm,435371,284,12829.141215,0.676431,1
+adjusted,5,repeated_likely_warm,432603,284,14163.212463,0.569269,1
