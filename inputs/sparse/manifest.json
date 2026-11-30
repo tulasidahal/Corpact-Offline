@@ -1,0 +1,183 @@
+{
+  "format": 1,
+  "status": "complete",
+  "app": "corpact_shadow",
+  "command": "corpact_shadow",
+  "captured_at_utc": "2026-11-29T07:10:00.928941+00:00",
+  "python": "3.12.3",
+  "packages": {
+    "Django": "4.2",
+    "numpy": "2.2.3",
+    "scipy": "1.16.3",
+    "pandas": "2.3.3",
+    "clickhouse-driver": "0.2.9"
+  },
+  "classification": "PRIVATE_PENDING_REDISTRIBUTION_REVIEW",
+  "configuration": {
+    "$": "map",
+    "v": [
+      [
+        "mysql_alias",
+        "default"
+      ],
+      [
+        "allowed_mysql_aliases",
+        {
+          "$": "tuple",
+          "v": [
+            "default"
+          ]
+        }
+      ],
+      [
+        "raw_model",
+        "livedata.DaywiseLiveData"
+      ],
+      [
+        "adjusted_model",
+        "livedata.DaywiseAdjusted"
+      ],
+      [
+        "raw_date_mode",
+        "iso"
+      ],
+      [
+        "adjusted_date_mode",
+        "epoch"
+      ],
+      [
+        "symbols",
+        [
+          "NABIL",
+          "SHIVM"
+        ]
+      ],
+      [
+        "max_mysql_rows",
+        100000
+      ],
+      [
+        "max_total_rows",
+        1500000
+      ],
+      [
+        "max_universe_symbols",
+        1000
+      ],
+      [
+        "symbol_batch_size",
+        16
+      ],
+      [
+        "max_execution_time_ms",
+        60000
+      ]
+    ]
+  },
+  "options": {
+    "$": "map",
+    "v": [
+      [
+        "check",
+        false
+      ],
+      [
+        "date",
+        "2026-11-24"
+      ],
+      [
+        "symbols",
+        null
+      ],
+      [
+        "all_symbols",
+        true
+      ],
+      [
+        "previous",
+        null
+      ],
+      [
+        "replay",
+        true
+      ],
+      [
+        "database",
+        "default"
+      ],
+      [
+        "output",
+        null
+      ],
+      [
+        "sparse",
+        true
+      ],
+      [
+        "reps",
+        5
+      ],
+      [
+        "max_rows",
+        1500000
+      ],
+      [
+        "confirm_select_only",
+        true
+      ]
+    ]
+  },
+  "fresh_state": false,
+  "events": [
+    {
+      "name": "discover",
+      "file": "000000.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 284
+    },
+    {
+      "name": "metadata",
+      "file": "000001.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 2
+    },
+    {
+      "name": "read",
+      "file": "000002.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 2
+    },
+    {
+      "name": "read",
+      "file": "000003.jsonl.gz",
+      "complete": true,
+      "stream": false,
+      "top_level_items": 2
+    }
+  ],
+  "input_files": {
+    "calls/000000.jsonl.gz": "099c99bbf66cbb8042edd7374030d0c5647c41a942eac7fe3904ea16a30696cb",
+    "calls/000001.jsonl.gz": "7a41485ff25b46e5f37a2cdca3105da40122196d0f7a410a7307a6d4d33455d8",
+    "calls/000002.jsonl.gz": "12896818f82dccae4103a6f4f4c9cded25fe574660ee11809cf4de8b157a94aa",
+    "calls/000003.jsonl.gz": "28c7a23da5c12bbc9a845a09a158b205424ef59d26ff3ce63905d186283b389a"
+  },
+  "source_code_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "apps.py": "736c7ea181d7b386281f89e1eb522416731aed993eb35fb2a3c1cddcb9e5a155",
+    "e2e_checksums.py": "ef728a28fcf3b3a63f3ea7835f4a986e72fc915abb0061cfb27cfcd2796fe8a5",
+    "e2e_protocol.py": "859d821c7d4c562e06a02635d33bb31933866dd4259f56407d0e44407a6358b7",
+    "e2e_source.py": "a703538346164517ef213c152580bbefcb4cc70f138b0ee24dcbb608d6aec836",
+    "engine.py": "0b4082fa78331921179878e1f947d45a07abb2b22646116dc973ac0093e49a3f",
+    "management/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "management/commands/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "management/commands/corpact_e2e.py": "903cc580b703c29ad566a627f12af822a5d03f0928c40f6f53dac8c0e6a872b6",
+    "management/commands/corpact_shadow.py": "e4a2aeb8c94d6e7aa72601377779665e4dfa36d473aaa8c4d0b647e6975caee5",
+    "sources.py": "28e295dac2d04f81fed5c6a61d5773e2aefa2e25e5c98a3172b853e23427e3de",
+    "universe.py": "eac9bffdb4cc1542631fd7ca312f0a2e401a102ece6f525eee630276714324ea",
+    "v3.py": "14d0a0f94193747c484e8b13b8d5b56c5e59938429085d39b69b48af78cafae7"
+  },
+  "timing_note": "Capture overhead present; do not use as original production latency or SQL benchmark."
+}
